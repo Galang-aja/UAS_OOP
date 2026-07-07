@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/galan/OneDrive/Desktop/Java/PerpustakaanModern/PerpustakaanModern/src/view/PeminjamanForm.java</file>
+            <file>file:/C:/Users/galan/OneDrive/Desktop/Java/PerpustakaanModern/PerpustakaanModern/src/model/Peminjaman.java</file>
+            <file>file:/C:/Users/galan/OneDrive/Desktop/Java/PerpustakaanModern/PerpustakaanModern/src/dao/PeminjamanDAO.java</file>
+            <file>file:/C:/Users/galan/OneDrive/Desktop/Java/PerpustakaanModern/PerpustakaanModern/src/controller/PeminjamanController.java</file>
+            <file>file:/C:/Users/galan/OneDrive/Desktop/Java/PerpustakaanModern/PerpustakaanModern/src/view/PengembalianForm.java</file>
+            <file>file:/C:/Users/galan/OneDrive/Desktop/Java/PerpustakaanModern/PerpustakaanModern/src/model/Pengembalian.java</file>
+            <file>file:/C:/Users/galan/OneDrive/Desktop/Java/PerpustakaanModern/PerpustakaanModern/src/dao/PengembalianDAO.java</file>
+            <file>file:/C:/Users/galan/OneDrive/Desktop/Java/PerpustakaanModern/PerpustakaanModern/src/view/BukuForm.java</file>
+            <file>file:/C:/Users/galan/OneDrive/Desktop/Java/PerpustakaanModern/PerpustakaanModern/src/controller/PengembalianController.java</file>
+            <file>file:/C:/Users/galan/OneDrive/Desktop/Java/PerpustakaanModern/PerpustakaanModern/src/dao/UserDAO.java</file>
+            <file>file:/C:/Users/galan/OneDrive/Desktop/Java/PerpustakaanModern/PerpustakaanModern/src/controller/AnggotaController.java</file>
+            <file>file:/C:/Users/galan/OneDrive/Desktop/Java/PerpustakaanModern/PerpustakaanModern/src/controller/BukuController.java</file>
+            <file>file:/C:/Users/galan/OneDrive/Desktop/Java/PerpustakaanModern/PerpustakaanModern/src/controller/DashboardController.java</file>
+            <file>file:/C:/Users/galan/OneDrive/Desktop/Java/PerpustakaanModern/PerpustakaanModern/src/controller/LoginController.java</file>
+            <file>file:/C:/Users/galan/OneDrive/Desktop/Java/PerpustakaanModern/PerpustakaanModern/src/dao/AnggotaDAO.java</file>
+            <file>file:/C:/Users/galan/OneDrive/Desktop/Java/PerpustakaanModern/PerpustakaanModern/src/dao/BukuDAO.java</file>
+            <file>file:/C:/Users/galan/OneDrive/Desktop/Java/PerpustakaanModern/PerpustakaanModern/src/view/AnggotaForm.java</file>
+            <file>file:/C:/Users/galan/OneDrive/Desktop/Java/PerpustakaanModern/PerpustakaanModern/src/view/DashboardForm.java</file>
+            <file>file:/C:/Users/galan/OneDrive/Desktop/Java/PerpustakaanModern/PerpustakaanModern/src/view/LoginForm.java</file>
+            <file>file:/C:/Users/galan/OneDrive/Desktop/Java/PerpustakaanModern/PerpustakaanModern/src/model/Anggota.java</file>
+            <file>file:/C:/Users/galan/OneDrive/Desktop/Java/PerpustakaanModern/PerpustakaanModern/src/model/Buku.java</file>
+            <file>file:/C:/Users/galan/OneDrive/Desktop/Java/PerpustakaanModern/PerpustakaanModern/src/config/DBConnection.java</file>
+        </group>
+    </open-files>
+</project-private>
